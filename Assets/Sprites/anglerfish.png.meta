@@ -1,0 +1,1599 @@
+fileFormatVersion: 2
+guid: 685bcc8e253ab36419d29d60031fa26d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7641563930861066185
+    second: anglerfish_0
+  - first:
+      213: 7194293899612164946
+    second: anglerfish_1
+  - first:
+      213: -8132125142627212204
+    second: anglerfish_2
+  - first:
+      213: -2016067332718422927
+    second: anglerfish_3
+  - first:
+      213: 8895587820366867434
+    second: anglerfish_4
+  - first:
+      213: 6535754971249878899
+    second: anglerfish_5
+  - first:
+      213: -4673970139593883892
+    second: anglerfish_6
+  - first:
+      213: -3766632560703981201
+    second: anglerfish_7
+  - first:
+      213: -6349351605375374977
+    second: anglerfish_8
+  - first:
+      213: -3263327093964754339
+    second: anglerfish_9
+  - first:
+      213: -1094047588551428531
+    second: anglerfish_10
+  - first:
+      213: 7382460459786298980
+    second: anglerfish_11
+  - first:
+      213: -8888116555578248159
+    second: anglerfish_12
+  - first:
+      213: 7282709513572798539
+    second: anglerfish_13
+  - first:
+      213: -2874294117320749722
+    second: anglerfish_14
+  - first:
+      213: -8280918529548228339
+    second: anglerfish_15
+  - first:
+      213: 4020504341569335114
+    second: anglerfish_16
+  - first:
+      213: -7150431622107444434
+    second: anglerfish_17
+  - first:
+      213: -1035155301769452504
+    second: anglerfish_18
+  - first:
+      213: -4941543307203168512
+    second: anglerfish_19
+  - first:
+      213: -5637212215726167418
+    second: anglerfish_20
+  - first:
+      213: 2731287191912013005
+    second: anglerfish_21
+  - first:
+      213: 2201619456466530211
+    second: anglerfish_22
+  - first:
+      213: 7030904665497904592
+    second: anglerfish_23
+  - first:
+      213: -7532537645815894991
+    second: anglerfish_24
+  - first:
+      213: 4361053834708779696
+    second: anglerfish_25
+  - first:
+      213: 5341888783752058946
+    second: anglerfish_26
+  - first:
+      213: 7915145407575253999
+    second: anglerfish_27
+  - first:
+      213: 1692097911830017750
+    second: anglerfish_28
+  - first:
+      213: -1998689565379317017
+    second: anglerfish_29
+  - first:
+      213: 8507656946806956749
+    second: anglerfish_30
+  - first:
+      213: 8030720044755960197
+    second: anglerfish_31
+  - first:
+      213: -5016780170622226965
+    second: anglerfish_32
+  - first:
+      213: -4947039699477864868
+    second: anglerfish_33
+  - first:
+      213: -4199203576519924232
+    second: anglerfish_34
+  - first:
+      213: -7563046364248164778
+    second: anglerfish_35
+  - first:
+      213: 5311826757802229812
+    second: anglerfish_36
+  - first:
+      213: -8385647859810276400
+    second: anglerfish_37
+  - first:
+      213: -3295704496974933929
+    second: anglerfish_38
+  - first:
+      213: 266438834075982160
+    second: anglerfish_39
+  - first:
+      213: -4833969437398095981
+    second: anglerfish_40
+  - first:
+      213: -860037550446899701
+    second: anglerfish_41
+  - first:
+      213: -2624376258497828483
+    second: anglerfish_42
+  - first:
+      213: -6996120688452088441
+    second: anglerfish_43
+  - first:
+      213: -3640755887006436801
+    second: anglerfish_44
+  - first:
+      213: 50098386687408072
+    second: anglerfish_45
+  - first:
+      213: -783495851475589514
+    second: anglerfish_46
+  - first:
+      213: -1372681617341633430
+    second: anglerfish_47
+  - first:
+      213: 169315882926466569
+    second: anglerfish_48
+  - first:
+      213: 8269379764678047596
+    second: anglerfish_49
+  - first:
+      213: -8179691837161962932
+    second: anglerfish_50
+  - first:
+      213: -1742202335752718644
+    second: anglerfish_51
+  - first:
+      213: -3508303759151148754
+    second: anglerfish_52
+  - first:
+      213: 1202752585441770020
+    second: anglerfish_53
+  - first:
+      213: -6277045090965664614
+    second: anglerfish_54
+  - first:
+      213: 1047222759095303666
+    second: anglerfish_55
+  - first:
+      213: -4287289976929763181
+    second: anglerfish_56
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: anglerfish_0
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 525
+        width: 97
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 738a6947716b3f590800000000000000
+      internalID: -7641563930861066185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_1
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 530
+        width: 127
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25394284f2447d360800000000000000
+      internalID: 7194293899612164946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_2
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 530
+        width: 121
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454aea4c443e42f80800000000000000
+      internalID: -8132125142627212204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_3
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 525
+        width: 84
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1749c06417d7504e0800000000000000
+      internalID: -2016067332718422927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_4
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 396
+        width: 155
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb2245edf9737b70800000000000000
+      internalID: 8895587820366867434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_5
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 397
+        width: 150
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 377a758b48aa3ba50800000000000000
+      internalID: 6535754971249878899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_6
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 394
+        width: 164
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f39bafbe8b22fb0800000000000000
+      internalID: -4673970139593883892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_7
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 500
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f69b1db74ab3abbc0800000000000000
+      internalID: -3766632560703981201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_8
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 501
+        width: 50
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f796b8fea5292e7a0800000000000000
+      internalID: -6349351605375374977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_9
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 496
+        width: 55
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d52b2524c4556b2d0800000000000000
+      internalID: -3263327093964754339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_10
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 500
+        width: 55
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d46f405c38921d0f0800000000000000
+      internalID: -1094047588551428531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_11
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 405
+        width: 109
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 466ede99ca4c37660800000000000000
+      internalID: 7382460459786298980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_12
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 410
+        width: 109
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1247d7e751117a480800000000000000
+      internalID: -8888116555578248159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_13
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 408
+        width: 110
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b405dd697b1611560800000000000000
+      internalID: 7282709513572798539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_14
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 407
+        width: 115
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d0a1d9ab47c18d0800000000000000
+      internalID: -2874294117320749722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_15
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 366
+        width: 134
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d09e358b874441d80800000000000000
+      internalID: -8280918529548228339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_16
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 364
+        width: 54
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4fe729a563bbc730800000000000000
+      internalID: 4020504341569335114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_17
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 363
+        width: 65
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2bc095035094cc90800000000000000
+      internalID: -7150431622107444434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_18
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 367
+        width: 75
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8246baeccb362a1f0800000000000000
+      internalID: -1035155301769452504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_19
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 367
+        width: 56
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00732f32b8c1c6bb0800000000000000
+      internalID: -4941543307203168512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_20
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 367
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a26266b5994c1b0800000000000000
+      internalID: -5637212215726167418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_21
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 363
+        width: 108
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc5d75ea3b77e520800000000000000
+      internalID: 2731287191912013005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_22
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 367
+        width: 49
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3afa6412b39bd8e10800000000000000
+      internalID: 2201619456466530211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_23
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 367
+        width: 55
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d5a3acba8ac29160800000000000000
+      internalID: 7030904665497904592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_24
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 314
+        width: 124
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13ce2e39bec077790800000000000000
+      internalID: -7532537645815894991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_25
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 309
+        width: 86
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b20c285b53958c30800000000000000
+      internalID: 4361053834708779696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_26
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 275
+        width: 108
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2485f29db83322a40800000000000000
+      internalID: 5341888783752058946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_27
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 275
+        width: 113
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe3661cdfce38dd60800000000000000
+      internalID: 7915145407575253999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_28
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 274
+        width: 114
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d6fecfe51a8b7710800000000000000
+      internalID: 1692097911830017750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_29
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 275
+        width: 109
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e239470e6a3344e0800000000000000
+      internalID: -1998689565379317017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_30
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 283
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc22059eae4411670800000000000000
+      internalID: 8507656946806956749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_31
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 283
+        width: 50
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 581c9460559d27f60800000000000000
+      internalID: 8030720044755960197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_32
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 280
+        width: 55
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beda6ddc301d06ab0800000000000000
+      internalID: -5016780170622226965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_33
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 282
+        width: 54
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5eddd69a95985bb0800000000000000
+      internalID: -4947039699477864868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_34
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 203
+        width: 110
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f5eaf1789e69b5c0800000000000000
+      internalID: -4199203576519924232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_35
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 200
+        width: 111
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656bd270769aa0790800000000000000
+      internalID: -7563046364248164778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_36
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 203
+        width: 110
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 430873ffa4667b940800000000000000
+      internalID: 5311826757802229812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_37
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 198
+        width: 111
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db6e7853b130ab80800000000000000
+      internalID: -8385647859810276400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_38
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 231
+        width: 96
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 750d62da83e4342d0800000000000000
+      internalID: -3295704496974933929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_39
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 231
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 059d77b35b492b300800000000000000
+      internalID: 266438834075982160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_40
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 231
+        width: 94
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 397aacc786a4aecb0800000000000000
+      internalID: -4833969437398095981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_41
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 226
+        width: 94
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e8d1097688014f0800000000000000
+      internalID: -860037550446899701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_42
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 42
+        width: 213
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d79a44b82b7549bd0800000000000000
+      internalID: -2624376258497828483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_43
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 12
+        width: 214
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78d4d070d49c8ee90800000000000000
+      internalID: -6996120688452088441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_44
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 189
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f32b1117fcf697dc0800000000000000
+      internalID: -3640755887006436801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_45
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 159
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7b25e973cf1b000800000000000000
+      internalID: 50098386687408072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_46
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 154
+        width: 108
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6762ec99ca67025f0800000000000000
+      internalID: -783495851475589514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_47
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 158
+        width: 49
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ca4a0875143fce0800000000000000
+      internalID: -1372681617341633430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_48
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 158
+        width: 55
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 906e9a006e7895200800000000000000
+      internalID: 169315882926466569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_49
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 50
+        width: 110
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67307a351db2c270800000000000000
+      internalID: 8269379764678047596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_50
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 51
+        width: 121
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c428cc9ac95eb7e80800000000000000
+      internalID: -8179691837161962932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_51
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 51
+        width: 117
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc67a9ac43472d7e0800000000000000
+      internalID: -1742202335752718644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_52
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 51
+        width: 110
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e21d0af9150005fc0800000000000000
+      internalID: -3508303759151148754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_53
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 12
+        width: 67
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a70ff9a1901b010800000000000000
+      internalID: 1202752585441770020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_54
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 9
+        width: 60
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9cc1e93fb473e8a0800000000000000
+      internalID: -6277045090965664614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_55
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 12
+        width: 76
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd749c0d8b788e00800000000000000
+      internalID: 1047222759095303666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anglerfish_56
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 8
+        width: 56
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39042042b7c7084c0800000000000000
+      internalID: -4287289976929763181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      anglerfish_0: -7641563930861066185
+      anglerfish_1: 7194293899612164946
+      anglerfish_10: -1094047588551428531
+      anglerfish_11: 7382460459786298980
+      anglerfish_12: -8888116555578248159
+      anglerfish_13: 7282709513572798539
+      anglerfish_14: -2874294117320749722
+      anglerfish_15: -8280918529548228339
+      anglerfish_16: 4020504341569335114
+      anglerfish_17: -7150431622107444434
+      anglerfish_18: -1035155301769452504
+      anglerfish_19: -4941543307203168512
+      anglerfish_2: -8132125142627212204
+      anglerfish_20: -5637212215726167418
+      anglerfish_21: 2731287191912013005
+      anglerfish_22: 2201619456466530211
+      anglerfish_23: 7030904665497904592
+      anglerfish_24: -7532537645815894991
+      anglerfish_25: 4361053834708779696
+      anglerfish_26: 5341888783752058946
+      anglerfish_27: 7915145407575253999
+      anglerfish_28: 1692097911830017750
+      anglerfish_29: -1998689565379317017
+      anglerfish_3: -2016067332718422927
+      anglerfish_30: 8507656946806956749
+      anglerfish_31: 8030720044755960197
+      anglerfish_32: -5016780170622226965
+      anglerfish_33: -4947039699477864868
+      anglerfish_34: -4199203576519924232
+      anglerfish_35: -7563046364248164778
+      anglerfish_36: 5311826757802229812
+      anglerfish_37: -8385647859810276400
+      anglerfish_38: -3295704496974933929
+      anglerfish_39: 266438834075982160
+      anglerfish_4: 8895587820366867434
+      anglerfish_40: -4833969437398095981
+      anglerfish_41: -860037550446899701
+      anglerfish_42: -2624376258497828483
+      anglerfish_43: -6996120688452088441
+      anglerfish_44: -3640755887006436801
+      anglerfish_45: 50098386687408072
+      anglerfish_46: -783495851475589514
+      anglerfish_47: -1372681617341633430
+      anglerfish_48: 169315882926466569
+      anglerfish_49: 8269379764678047596
+      anglerfish_5: 6535754971249878899
+      anglerfish_50: -8179691837161962932
+      anglerfish_51: -1742202335752718644
+      anglerfish_52: -3508303759151148754
+      anglerfish_53: 1202752585441770020
+      anglerfish_54: -6277045090965664614
+      anglerfish_55: 1047222759095303666
+      anglerfish_56: -4287289976929763181
+      anglerfish_6: -4673970139593883892
+      anglerfish_7: -3766632560703981201
+      anglerfish_8: -6349351605375374977
+      anglerfish_9: -3263327093964754339
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

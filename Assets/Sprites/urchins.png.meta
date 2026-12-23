@@ -1,0 +1,1495 @@
+fileFormatVersion: 2
+guid: f362d2ae579658b489acef5fb30542fd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3829901522598769710
+    second: urchins_0
+  - first:
+      213: -5450227328826658729
+    second: urchins_1
+  - first:
+      213: 2223753426351958256
+    second: urchins_2
+  - first:
+      213: 5300252708699683599
+    second: urchins_3
+  - first:
+      213: 7137507499073243089
+    second: urchins_4
+  - first:
+      213: -6430037250715820777
+    second: urchins_5
+  - first:
+      213: -2712812765804336468
+    second: urchins_6
+  - first:
+      213: -5748940557038954448
+    second: urchins_7
+  - first:
+      213: -8557771775659073036
+    second: urchins_8
+  - first:
+      213: -2079263391423671428
+    second: urchins_9
+  - first:
+      213: 65722080824245437
+    second: urchins_10
+  - first:
+      213: 403068377431999785
+    second: urchins_11
+  - first:
+      213: -4990231289356082103
+    second: urchins_12
+  - first:
+      213: 4596623351222132609
+    second: urchins_13
+  - first:
+      213: -42357313404491696
+    second: urchins_14
+  - first:
+      213: -8129653329263970932
+    second: urchins_15
+  - first:
+      213: -304908857868369048
+    second: urchins_16
+  - first:
+      213: 5556278280098880155
+    second: urchins_17
+  - first:
+      213: -5229196806247554258
+    second: urchins_18
+  - first:
+      213: -310603875331349726
+    second: urchins_19
+  - first:
+      213: -8644402821535838215
+    second: urchins_20
+  - first:
+      213: -551600863327107472
+    second: urchins_21
+  - first:
+      213: 6599047950882058143
+    second: urchins_22
+  - first:
+      213: 8039631007628044698
+    second: urchins_23
+  - first:
+      213: -1816122109773655564
+    second: urchins_24
+  - first:
+      213: -3222519140913412649
+    second: urchins_25
+  - first:
+      213: -6323451122831337492
+    second: urchins_26
+  - first:
+      213: -4320419100888534753
+    second: urchins_27
+  - first:
+      213: -5859531445901480387
+    second: urchins_28
+  - first:
+      213: -1069938094219323201
+    second: urchins_29
+  - first:
+      213: 3337932241923014862
+    second: urchins_30
+  - first:
+      213: 6752570185442101645
+    second: urchins_31
+  - first:
+      213: -8241758129791683394
+    second: urchins_32
+  - first:
+      213: -6722608452021041130
+    second: urchins_33
+  - first:
+      213: 5829528720198695709
+    second: urchins_34
+  - first:
+      213: -1600545597390506084
+    second: urchins_35
+  - first:
+      213: 8749396473285029291
+    second: urchins_36
+  - first:
+      213: -2182534035763440789
+    second: urchins_37
+  - first:
+      213: 8473641172368985473
+    second: urchins_38
+  - first:
+      213: -2630593359520852785
+    second: urchins_39
+  - first:
+      213: 6279572099097969094
+    second: urchins_40
+  - first:
+      213: -7736302980361308580
+    second: urchins_41
+  - first:
+      213: -294898959597068542
+    second: urchins_42
+  - first:
+      213: -6854743069923541561
+    second: urchins_43
+  - first:
+      213: 2057376072798851266
+    second: urchins_44
+  - first:
+      213: 464731570860326580
+    second: urchins_45
+  - first:
+      213: 4319361811343362170
+    second: urchins_46
+  - first:
+      213: 8884732290054868483
+    second: urchins_47
+  - first:
+      213: -1752756017003590599
+    second: urchins_48
+  - first:
+      213: -3846752370908675196
+    second: urchins_49
+  - first:
+      213: 5636903391110093943
+    second: urchins_50
+  - first:
+      213: 3863851186273959901
+    second: urchins_51
+  - first:
+      213: -7115191725999902336
+    second: urchins_52
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: urchins_0
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 525
+        width: 97
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e243a33a42b862530800000000000000
+      internalID: 3829901522598769710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_1
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 530
+        width: 127
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7503928fe17ec54b0800000000000000
+      internalID: -5450227328826658729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_2
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 530
+        width: 116
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f824c595fb5cde10800000000000000
+      internalID: 2223753426351958256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_3
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 526
+        width: 85
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0bb8d1b1c74e8940800000000000000
+      internalID: 5300252708699683599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_4
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 388
+        width: 147
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d782f711458d0360800000000000000
+      internalID: 7137507499073243089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_5
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 393
+        width: 141
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ddd82303be3c6a0800000000000000
+      internalID: -6430037250715820777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_6
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 394
+        width: 123
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa6610a9272a5ad0800000000000000
+      internalID: -2712812765804336468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_7
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 500
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0385bd6c509a730b0800000000000000
+      internalID: -5748940557038954448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_8
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 501
+        width: 100
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f12afa39efac3980800000000000000
+      internalID: -8557771775659073036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_9
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 501
+        width: 53
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c73d7bf36f8f423e0800000000000000
+      internalID: -2079263391423671428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_10
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 404
+        width: 105
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbcbd6162ed79e000800000000000000
+      internalID: 65722080824245437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_11
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 404
+        width: 104
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9250701cd8cf79500800000000000000
+      internalID: 403068377431999785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_12
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 407
+        width: 105
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94424eae4132fbab0800000000000000
+      internalID: -4990231289356082103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_13
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 403
+        width: 106
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18f5cdf759c7acf30800000000000000
+      internalID: 4596623351222132609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_14
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 367
+        width: 73
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058a2e47f34896ff0800000000000000
+      internalID: -42357313404491696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_15
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 367
+        width: 53
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85362aae5bad2f80800000000000000
+      internalID: -8129653329263970932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_16
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 367
+        width: 51
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 863c2ed520fb4cbf0800000000000000
+      internalID: -304908857868369048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_17
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 367
+        width: 60
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a138648addb1d40800000000000000
+      internalID: 5556278280098880155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_18
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 367
+        width: 107
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e23e10fc5392e67b0800000000000000
+      internalID: -5229196806247554258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_19
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 367
+        width: 64
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223e309cb6380bbf0800000000000000
+      internalID: -310603875331349726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_20
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 373
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ffc8fe0f69e80880800000000000000
+      internalID: -8644402821535838215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_21
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 368
+        width: 104
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 076c693ffe15858f0800000000000000
+      internalID: -551600863327107472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_22
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 368
+        width: 54
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f2818e527849b50800000000000000
+      internalID: 6599047950882058143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_23
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 373
+        width: 54
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a99a2ee3ec1829f60800000000000000
+      internalID: 8039631007628044698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_24
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 209
+        width: 137
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f1553a3096dbc6e0800000000000000
+      internalID: -1816122109773655564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_25
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 207
+        width: 147
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d585fb3aef4743d0800000000000000
+      internalID: -3222519140913412649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_26
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 209
+        width: 147
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce7d715f4b69e38a0800000000000000
+      internalID: -6323451122831337492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_27
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 274
+        width: 105
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11f9b2e7b9ca04c0800000000000000
+      internalID: -4320419100888534753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_28
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 275
+        width: 102
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3eafc0f133ceaea0800000000000000
+      internalID: -5859531445901480387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_29
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 271
+        width: 109
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb8166ad8f0d621f0800000000000000
+      internalID: -1069938094219323201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_30
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 275
+        width: 103
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec0052c50b7b25e20800000000000000
+      internalID: 3337932241923014862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_31
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 231
+        width: 92
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d898b289ec2f5bd50800000000000000
+      internalID: 6752570185442101645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_32
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 231
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb4341dc5a46f9d80800000000000000
+      internalID: -8241758129791683394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_33
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 231
+        width: 90
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6184f351b3f74b2a0800000000000000
+      internalID: -6722608452021041130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_34
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 226
+        width: 91
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1b716f1c75a6e050800000000000000
+      internalID: 5829528720198695709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_35
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 183
+        width: 104
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9739bc5248b9c9e0800000000000000
+      internalID: -1600545597390506084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_36
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 183
+        width: 63
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bada5357cb91c6970800000000000000
+      internalID: 8749396473285029291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_37
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 41
+        width: 222
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63de18abd416b1e0800000000000000
+      internalID: -2182534035763440789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_38
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 30
+        width: 170
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d8d2140cb689570800000000000000
+      internalID: 8473641172368985473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_39
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 189
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc41249e6414e7bd0800000000000000
+      internalID: -2630593359520852785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_40
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 159
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c14034bd85852750800000000000000
+      internalID: 6279572099097969094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_41
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 155
+        width: 104
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c56b4c49d6123a490800000000000000
+      internalID: -7736302980361308580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_42
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 155
+        width: 54
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f959c65fe48ebf0800000000000000
+      internalID: -294898959597068542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_43
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 159
+        width: 53
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cdf2a2fe7f0fd0a0800000000000000
+      internalID: -6854743069923541561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_44
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 43
+        width: 110
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c0509443a44d8c10800000000000000
+      internalID: 2057376072798851266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_45
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 42
+        width: 110
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bef905c6ee037600800000000000000
+      internalID: 464731570860326580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_46
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 42
+        width: 109
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a784285bea471fb30800000000000000
+      internalID: 4319361811343362170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_47
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 42
+        width: 109
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30ec929c1f8ec4b70800000000000000
+      internalID: 8884732290054868483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_48
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 9
+        width: 129
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c829460b5fca7e0800000000000000
+      internalID: -1752756017003590599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_49
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 12
+        width: 75
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 483c81189179d9ac0800000000000000
+      internalID: -3846752370908675196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_50
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 8
+        width: 53
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77cdf44c4cd4a3e40800000000000000
+      internalID: 5636903391110093943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_51
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 12
+        width: 40
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddfb4deae282f9530800000000000000
+      internalID: 3863851186273959901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: urchins_52
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 12
+        width: 69
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0813af6b2d2c14d90800000000000000
+      internalID: -7115191725999902336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      urchins_0: 3829901522598769710
+      urchins_1: -5450227328826658729
+      urchins_10: 65722080824245437
+      urchins_11: 403068377431999785
+      urchins_12: -4990231289356082103
+      urchins_13: 4596623351222132609
+      urchins_14: -42357313404491696
+      urchins_15: -8129653329263970932
+      urchins_16: -304908857868369048
+      urchins_17: 5556278280098880155
+      urchins_18: -5229196806247554258
+      urchins_19: -310603875331349726
+      urchins_2: 2223753426351958256
+      urchins_20: -8644402821535838215
+      urchins_21: -551600863327107472
+      urchins_22: 6599047950882058143
+      urchins_23: 8039631007628044698
+      urchins_24: -1816122109773655564
+      urchins_25: -3222519140913412649
+      urchins_26: -6323451122831337492
+      urchins_27: -4320419100888534753
+      urchins_28: -5859531445901480387
+      urchins_29: -1069938094219323201
+      urchins_3: 5300252708699683599
+      urchins_30: 3337932241923014862
+      urchins_31: 6752570185442101645
+      urchins_32: -8241758129791683394
+      urchins_33: -6722608452021041130
+      urchins_34: 5829528720198695709
+      urchins_35: -1600545597390506084
+      urchins_36: 8749396473285029291
+      urchins_37: -2182534035763440789
+      urchins_38: 8473641172368985473
+      urchins_39: -2630593359520852785
+      urchins_4: 7137507499073243089
+      urchins_40: 6279572099097969094
+      urchins_41: -7736302980361308580
+      urchins_42: -294898959597068542
+      urchins_43: -6854743069923541561
+      urchins_44: 2057376072798851266
+      urchins_45: 464731570860326580
+      urchins_46: 4319361811343362170
+      urchins_47: 8884732290054868483
+      urchins_48: -1752756017003590599
+      urchins_49: -3846752370908675196
+      urchins_5: -6430037250715820777
+      urchins_50: 5636903391110093943
+      urchins_51: 3863851186273959901
+      urchins_52: -7115191725999902336
+      urchins_6: -2712812765804336468
+      urchins_7: -5748940557038954448
+      urchins_8: -8557771775659073036
+      urchins_9: -2079263391423671428
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

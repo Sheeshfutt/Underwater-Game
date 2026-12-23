@@ -1,0 +1,1547 @@
+fileFormatVersion: 2
+guid: 6e8582cd56039c2439e32cc4ba184bd4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1898918936286717424
+    second: jellyfish_0
+  - first:
+      213: 5462400059112648395
+    second: jellyfish_1
+  - first:
+      213: -78061990173016979
+    second: jellyfish_2
+  - first:
+      213: -8645975425499938103
+    second: jellyfish_3
+  - first:
+      213: 2386596962174979442
+    second: jellyfish_4
+  - first:
+      213: 4979452960292522427
+    second: jellyfish_5
+  - first:
+      213: 1922624856426991728
+    second: jellyfish_6
+  - first:
+      213: -2763664983289051247
+    second: jellyfish_7
+  - first:
+      213: -80111953892769642
+    second: jellyfish_8
+  - first:
+      213: 6467356249284189503
+    second: jellyfish_9
+  - first:
+      213: 7071963686450535642
+    second: jellyfish_10
+  - first:
+      213: -1190368948356320760
+    second: jellyfish_11
+  - first:
+      213: 7940747477317931696
+    second: jellyfish_12
+  - first:
+      213: 8942902082051853569
+    second: jellyfish_13
+  - first:
+      213: 8310358448260486963
+    second: jellyfish_14
+  - first:
+      213: 262665776378658766
+    second: jellyfish_15
+  - first:
+      213: 9039036397141782736
+    second: jellyfish_16
+  - first:
+      213: 4930729461617554345
+    second: jellyfish_17
+  - first:
+      213: -8775262012670870706
+    second: jellyfish_18
+  - first:
+      213: -1000696770818049715
+    second: jellyfish_19
+  - first:
+      213: 8258699565423230291
+    second: jellyfish_20
+  - first:
+      213: 5627087502605308261
+    second: jellyfish_21
+  - first:
+      213: -4483381250231561405
+    second: jellyfish_22
+  - first:
+      213: 2659298308701494648
+    second: jellyfish_23
+  - first:
+      213: 1230353141848303292
+    second: jellyfish_24
+  - first:
+      213: 2093808049353969966
+    second: jellyfish_25
+  - first:
+      213: 8111542754915043407
+    second: jellyfish_26
+  - first:
+      213: -1028431663629741126
+    second: jellyfish_27
+  - first:
+      213: -4391600331068466258
+    second: jellyfish_28
+  - first:
+      213: 3268608102788061353
+    second: jellyfish_29
+  - first:
+      213: 52801688714720494
+    second: jellyfish_30
+  - first:
+      213: 1133426558441103217
+    second: jellyfish_31
+  - first:
+      213: -5099781312706064077
+    second: jellyfish_32
+  - first:
+      213: -3408296190037126317
+    second: jellyfish_33
+  - first:
+      213: 8271171385361014789
+    second: jellyfish_34
+  - first:
+      213: 5945207956404301452
+    second: jellyfish_35
+  - first:
+      213: -7812825061026040694
+    second: jellyfish_36
+  - first:
+      213: -1677352671028630183
+    second: jellyfish_37
+  - first:
+      213: 6295920934590124391
+    second: jellyfish_38
+  - first:
+      213: 4648616061717482246
+    second: jellyfish_39
+  - first:
+      213: -9064727523427784210
+    second: jellyfish_40
+  - first:
+      213: 1242835252370983674
+    second: jellyfish_41
+  - first:
+      213: 568288562822410332
+    second: jellyfish_42
+  - first:
+      213: 5053917324410286306
+    second: jellyfish_43
+  - first:
+      213: -8437442793545994652
+    second: jellyfish_44
+  - first:
+      213: -8637748959947213094
+    second: jellyfish_45
+  - first:
+      213: 9171320161842355989
+    second: jellyfish_46
+  - first:
+      213: 7363630246315218937
+    second: jellyfish_47
+  - first:
+      213: -4901895712994642019
+    second: jellyfish_48
+  - first:
+      213: 8358393574528726238
+    second: jellyfish_49
+  - first:
+      213: 1064761988214888501
+    second: jellyfish_50
+  - first:
+      213: -7305236412016304223
+    second: jellyfish_51
+  - first:
+      213: 3938436568232846111
+    second: jellyfish_52
+  - first:
+      213: -8838546323830300891
+    second: jellyfish_53
+  - first:
+      213: -261103044242810707
+    second: jellyfish_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: jellyfish_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 510
+        width: 134
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f5e1ae26b05a5a10800000000000000
+      internalID: 1898918936286717424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_1
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 510
+        width: 51
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce6b78a9e75ecb40800000000000000
+      internalID: 5462400059112648395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_2
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 510
+        width: 73
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6cf645980baaeef0800000000000000
+      internalID: -78061990173016979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_3
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 510
+        width: 85
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c2c15aa823530880800000000000000
+      internalID: -8645975425499938103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_4
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 510
+        width: 112
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d4778da45ee1120800000000000000
+      internalID: 2386596962174979442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_5
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 469
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9c00ac5129a1540800000000000000
+      internalID: 4979452960292522427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_6
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 469
+        width: 48
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 070daa3de198eaa10800000000000000
+      internalID: 1922624856426991728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_7
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 465
+        width: 58
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 197ced8175d75a9d0800000000000000
+      internalID: -2763664983289051247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_8
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 473
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69085f53a9263eef0800000000000000
+      internalID: -80111953892769642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_9
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 464
+        width: 70
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d9c724e3aa0c950800000000000000
+      internalID: 6467356249284189503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_10
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 469
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adc98530189a42260800000000000000
+      internalID: 7071963686450535642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_11
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 469
+        width: 52
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 802f0919fb5fa7fe0800000000000000
+      internalID: -1190368948356320760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_12
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 469
+        width: 90
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b25d9c32c3333e60800000000000000
+      internalID: 7940747477317931696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_13
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 293
+        width: 88
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10d4dc5ef029b1c70800000000000000
+      internalID: 8942902082051853569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_14
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 293
+        width: 87
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3379bb08af2545370800000000000000
+      internalID: 8310358448260486963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_15
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 292
+        width: 89
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecfb3b7c12d25a300800000000000000
+      internalID: 262665776378658766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_16
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 292
+        width: 90
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d0767b56bb117d70800000000000000
+      internalID: 9039036397141782736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_17
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 293
+        width: 88
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3744b32587d6440800000000000000
+      internalID: 4930729461617554345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_18
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 292
+        width: 89
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4bf5cb51b1083680800000000000000
+      internalID: -8775262012670870706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_19
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 293
+        width: 88
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d49728fb69fcc12f0800000000000000
+      internalID: -1000696770818049715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_20
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 257
+        width: 46
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d79bf8f7bcc9270800000000000000
+      internalID: 8258699565423230291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_21
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 261
+        width: 56
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56154d0254e671e40800000000000000
+      internalID: 5627087502605308261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_22
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 261
+        width: 72
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3431d43c184d7c1c0800000000000000
+      internalID: -4483381250231561405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_23
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 261
+        width: 67
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d13f1e8b9b7e420800000000000000
+      internalID: 2659298308701494648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_24
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 261
+        width: 55
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb66720f9a7131110800000000000000
+      internalID: 1230353141848303292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_25
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 261
+        width: 75
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e21d891d353be0d10800000000000000
+      internalID: 2093808049353969966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_26
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 257
+        width: 68
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f48ca17a82df19070800000000000000
+      internalID: 8111542754915043407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_27
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 201
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3d59dc9d64ab1f0800000000000000
+      internalID: -1028431663629741126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_28
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 197
+        width: 60
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab1d2f34c6ed03c0800000000000000
+      internalID: -4391600331068466258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_29
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 201
+        width: 94
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a855ac60cd6c5d20800000000000000
+      internalID: 3268608102788061353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_30
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 201
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4b16b2bd69bb000800000000000000
+      internalID: 52801688714720494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_31
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 201
+        width: 50
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f10e2237dbabf00800000000000000
+      internalID: 1133426558441103217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_32
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 201
+        width: 90
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 331daf77aefe939b0800000000000000
+      internalID: -5099781312706064077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_33
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 70
+        width: 94
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353158f4cac43b0d0800000000000000
+      internalID: -3408296190037126317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_34
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 64
+        width: 86
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500a1dc6d8a19c270800000000000000
+      internalID: 8271171385361014789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_35
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 62
+        width: 93
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8eed45232f918250800000000000000
+      internalID: 5945207956404301452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_36
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 66
+        width: 99
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a84f5494005439390800000000000000
+      internalID: -7812825061026040694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_37
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 58
+        width: 68
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d2948f1a8d8b8e0800000000000000
+      internalID: -1677352671028630183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_38
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 71
+        width: 69
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76190389bba9f5750800000000000000
+      internalID: 6295920934590124391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_39
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 85
+        width: 57
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60b88dfbda3338040800000000000000
+      internalID: 4648616061717482246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_40
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 52
+        width: 76
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9616c285e933280800000000000000
+      internalID: -9064727523427784210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_41
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 24
+        width: 53
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afac7e3c3107f3110800000000000000
+      internalID: 1242835252370983674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_42
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 28
+        width: 38
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5072fcdf67f2e700800000000000000
+      internalID: 568288562822410332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_43
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 28
+        width: 59
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e0faad970f132640800000000000000
+      internalID: 5053917324410286306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_44
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 28
+        width: 37
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ee2069b7e28ea80800000000000000
+      internalID: -8437442793545994652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_45
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 28
+        width: 45
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad6b85fe51d802880800000000000000
+      internalID: -8637748959947213094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_46
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 28
+        width: 37
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51fddff6813174f70800000000000000
+      internalID: 9171320161842355989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_47
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 24
+        width: 51
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f7d0f0e1bed03660800000000000000
+      internalID: 7363630246315218937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_48
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 28
+        width: 38
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d97b1f402d7f8fbb0800000000000000
+      internalID: -4901895712994642019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_49
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 12
+        width: 59
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed431bedbaafef370800000000000000
+      internalID: 8358393574528726238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_50
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 28
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53813ed036bc6ce00800000000000000
+      internalID: 1064761988214888501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_51
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 12
+        width: 73
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1afd48520369e9a90800000000000000
+      internalID: -7305236412016304223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_52
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 12
+        width: 74
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f136deb213328a630800000000000000
+      internalID: 3938436568232846111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_53
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 11
+        width: 66
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52f924572fc275580800000000000000
+      internalID: -8838546323830300891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jellyfish_54
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 28
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da852262a20606cf0800000000000000
+      internalID: -261103044242810707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      jellyfish_0: 1898918936286717424
+      jellyfish_1: 5462400059112648395
+      jellyfish_10: 7071963686450535642
+      jellyfish_11: -1190368948356320760
+      jellyfish_12: 7940747477317931696
+      jellyfish_13: 8942902082051853569
+      jellyfish_14: 8310358448260486963
+      jellyfish_15: 262665776378658766
+      jellyfish_16: 9039036397141782736
+      jellyfish_17: 4930729461617554345
+      jellyfish_18: -8775262012670870706
+      jellyfish_19: -1000696770818049715
+      jellyfish_2: -78061990173016979
+      jellyfish_20: 8258699565423230291
+      jellyfish_21: 5627087502605308261
+      jellyfish_22: -4483381250231561405
+      jellyfish_23: 2659298308701494648
+      jellyfish_24: 1230353141848303292
+      jellyfish_25: 2093808049353969966
+      jellyfish_26: 8111542754915043407
+      jellyfish_27: -1028431663629741126
+      jellyfish_28: -4391600331068466258
+      jellyfish_29: 3268608102788061353
+      jellyfish_3: -8645975425499938103
+      jellyfish_30: 52801688714720494
+      jellyfish_31: 1133426558441103217
+      jellyfish_32: -5099781312706064077
+      jellyfish_33: -3408296190037126317
+      jellyfish_34: 8271171385361014789
+      jellyfish_35: 5945207956404301452
+      jellyfish_36: -7812825061026040694
+      jellyfish_37: -1677352671028630183
+      jellyfish_38: 6295920934590124391
+      jellyfish_39: 4648616061717482246
+      jellyfish_4: 2386596962174979442
+      jellyfish_40: -9064727523427784210
+      jellyfish_41: 1242835252370983674
+      jellyfish_42: 568288562822410332
+      jellyfish_43: 5053917324410286306
+      jellyfish_44: -8437442793545994652
+      jellyfish_45: -8637748959947213094
+      jellyfish_46: 9171320161842355989
+      jellyfish_47: 7363630246315218937
+      jellyfish_48: -4901895712994642019
+      jellyfish_49: 8358393574528726238
+      jellyfish_5: 4979452960292522427
+      jellyfish_50: 1064761988214888501
+      jellyfish_51: -7305236412016304223
+      jellyfish_52: 3938436568232846111
+      jellyfish_53: -8838546323830300891
+      jellyfish_54: -261103044242810707
+      jellyfish_6: 1922624856426991728
+      jellyfish_7: -2763664983289051247
+      jellyfish_8: -80111953892769642
+      jellyfish_9: 6467356249284189503
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
