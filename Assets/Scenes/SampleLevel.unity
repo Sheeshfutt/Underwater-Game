@@ -6345,6 +6345,7 @@ GameObject:
   - component: {fileID: 724475130}
   - component: {fileID: 724475129}
   - component: {fileID: 724475128}
+  - component: {fileID: 724475133}
   - component: {fileID: 724475132}
   m_Layer: 2
   m_Name: Player
@@ -6513,6 +6514,22 @@ MonoBehaviour:
   strokeCooldown: 0.2
   sinkGravity: 0.45
   maxSinkSpeed: 2
+--- !u!114 &724475133
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 724475127}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94f659c8d70314c4594833af8c0fd4d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
+  maxHealth: 5
+  hitDamage: 1
+  healAmount: 1
+  isDead: 0
 --- !u!1 &760309254
 GameObject:
   m_ObjectHideFlags: 0
@@ -6803,7 +6820,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &881819134
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7660,7 +7677,7 @@ RectTransform:
   m_Father: {fileID: 1468596557}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 10}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -8149,7 +8166,7 @@ RectTransform:
   m_Father: {fileID: 1056360251}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -8712,7 +8729,7 @@ GameObject:
   - component: {fileID: 1704681636}
   - component: {fileID: 1704681638}
   - component: {fileID: 1704681637}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Coin
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9020,7 +9037,7 @@ CircleCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
